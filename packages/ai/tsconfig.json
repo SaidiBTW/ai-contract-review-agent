@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "module": "esnext",
+    "target": "es2023",
+    "types": [
+      "node"
+    ],
+    // Stricter Typechecking Options
+    "strict": true,
+    "skipLibCheck": true,
+  },
+  "include": [
+    "**/*.ts"
+  ]
+}

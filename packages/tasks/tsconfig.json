@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "lib": [
+      "ES2022",
+      "DOM"
+    ],
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "paths": {
+      "@packages/database": [
+        "../database/src/client.ts"
+      ],
+      "@packages/database/*": [
+        "../database/src/*"
+      ],
+      "@packages/infrastructure": [
+        "../infrastracture/src/email/resend.ts"
+      ],
+      "@packages/ai": [
+        "../ai/src/index.ts"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts"
+  ]
+}

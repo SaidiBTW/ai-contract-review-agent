@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+
+.agents/
+# cache
+.trigger/
+.turbo/
+.cache/
+
+# mac
+.DS_Store
+
+# build
+dist/
+build/
+.next/
+
+# uploads
+apps/web/uploads/
+
+# env
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+skills-lock.json

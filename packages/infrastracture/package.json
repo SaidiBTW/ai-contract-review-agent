@@ -1,0 +1,25 @@
+{
+  "name": "@packages/infrastructure",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/email/resend.ts",
+  "types": "src/email/resend.ts",
+  "exports": {
+    ".": "./src/email/resend.ts"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.41",
+    "typescript": "^6.0.3",
+    "dotenv": "^17.4.2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "resend": "^6.12.4"
+  }
+}
